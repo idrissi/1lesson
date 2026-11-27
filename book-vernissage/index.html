@@ -9,7 +9,7 @@
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
     <!-- FontAwesome Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <!-- Chart.js -->
@@ -46,9 +46,9 @@
                         }
                     },
                     fontFamily: {
-                        serif: ['"Playfair Display"', '"Cormorant Garamond"', 'Georgia', 'serif'],
+                        serif: ['"Montserrat"', 'sans-serif'],
                         sans: ['"Montserrat"', 'sans-serif'],
-                        cormorant: ['"Cormorant Garamond"', 'serif']
+                        cormorant: ['"Montserrat"', 'sans-serif']
                     }
                 }
             }
@@ -61,6 +61,12 @@
             color: #332226;
             font-family: 'Montserrat', sans-serif;
             overflow-x: hidden;
+        }
+
+
+        /* Consistent Montserrat type across the entire interface */
+        html, body, button, input, select, textarea, table, canvas {
+            font-family: 'Montserrat', sans-serif;
         }
 
         /* Canvas background for animated rose petals & golden sparkles */
@@ -188,11 +194,11 @@
     <header class="relative z-20 w-full px-4 py-3 bg-cream-100/90 backdrop-blur-md border-b border-gold-400/30 shadow-sm">
         <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-3">
             <div class="flex items-center space-x-3 cursor-pointer" onclick="navigateTo('home')">
-                <div class="w-10 h-10 rounded-full bg-wine-800 text-gold-400 flex items-center justify-center font-serif text-xl shadow">
+                <div class="w-10 h-10 rounded-full bg-wine-800 text-gold-400 flex items-center justify-center font-sans text-xl shadow">
                     <i class="fa-solid fa-book-open"></i>
                 </div>
                 <div>
-                    <h1 class="font-serif font-bold text-wine-900 tracking-wide leading-tight text-lg md:text-xl">
+                    <h1 class="font-sans font-bold text-wine-900 tracking-wide leading-tight text-lg md:text-xl">
                         КІТАП ВЕРНИСАЖЫ
                     </h1>
                     <p class="text-xs text-wine-800 font-medium tracking-wider">«БІРГЕ ОҚИМЫЗ — БІРГЕ ОЙ ТОЛҒАЙМЫЗ!»</p>
@@ -237,11 +243,11 @@
                     Әдеби іс-шара &bull; Оқырман ой-толғауы
                 </p>
 
-                <h1 class="font-serif text-3xl md:text-5xl font-bold text-wine-900 mb-2 leading-tight">
+                <h1 class="font-sans text-3xl md:text-5xl font-bold text-wine-900 mb-2 leading-tight">
                     КІТАП ВЕРНИСАЖЫ
                 </h1>
                 
-                <h2 class="font-serif italic text-xl md:text-2xl text-gold-600 font-semibold mb-6">
+                <h2 class="font-sans italic text-xl md:text-2xl text-gold-600 font-semibold mb-6">
                     Дулат Исабековтің «Гауһар тас» повесі
                 </h2>
 
@@ -251,8 +257,8 @@
                         <div class="w-48 h-68 md:w-56 md:h-80 bg-gradient-to-tr from-wine-900 via-wine-800 to-wine-700 rounded-r-xl rounded-l-sm shadow-2xl p-5 flex flex-col justify-between text-left border-r-4 border-gold-400 relative transform transition group-hover:scale-105 duration-300">
                             <div class="absolute top-0 left-0 bottom-0 w-3 bg-wine-900/60 rounded-l-sm border-r border-gold-400/30"></div>
                             <div class="pl-3">
-                                <span class="text-[10px] text-gold-300 tracking-widest uppercase block font-mono">Классикалық әдебиет</span>
-                                <h3 class="font-serif text-gold-400 font-bold text-2xl leading-tight mt-1">Гауһар тас</h3>
+                                <span class="text-[10px] text-gold-300 tracking-widest uppercase block font-sans">Классикалық әдебиет</span>
+                                <h3 class="font-sans text-gold-400 font-bold text-2xl leading-tight mt-1">Гауһар тас</h3>
                                 <p class="text-xs text-peach-200 mt-1 italic">Дулат Исабеков</p>
                             </div>
                             <div class="pl-3 text-center my-auto">
@@ -267,7 +273,7 @@
                     </div>
                 </div>
 
-                <p class="font-cormorant italic text-lg md:text-2xl text-wine-900 max-w-2xl mx-auto my-6 leading-relaxed">
+                <p class="font-sans italic text-lg md:text-2xl text-wine-900 max-w-2xl mx-auto my-6 leading-relaxed">
                     «Оқыған әр кітап жүректе із қалдырады. Өз әсеріңізбен бөлісіңіз!»
                 </p>
 
@@ -287,7 +293,7 @@
                     <div class="w-12 h-12 bg-peach-200 text-wine-800 rounded-full flex items-center justify-center mx-auto mb-3 text-xl">
                         <i class="fa-solid fa-address-card"></i>
                     </div>
-                    <h2 class="font-serif text-2xl md:text-3xl font-bold text-wine-900">
+                    <h2 class="font-sans text-2xl md:text-3xl font-bold text-wine-900">
                         КІТАП ВЕРНИСАЖЫНА ҚОШ КЕЛДІҢІЗ!
                     </h2>
                     <p class="text-gray-600 text-sm md:text-base mt-2">
@@ -334,7 +340,7 @@
                 </div>
 
                 <div class="text-center mb-8">
-                    <h2 class="font-serif text-2xl md:text-3xl font-bold text-wine-900 mb-3">
+                    <h2 class="font-sans text-2xl md:text-3xl font-bold text-wine-900 mb-3">
                         ПОВЕСТЬ ТУРАЛЫ БІР АУЫЗ СӨЗ…
                     </h2>
                     <p class="text-gray-700 text-sm md:text-base leading-relaxed max-w-xl mx-auto">
@@ -412,7 +418,7 @@
                 </div>
 
                 <div class="text-center mb-8">
-                    <h2 class="font-serif text-2xl md:text-3xl font-bold text-wine-900 mb-2">
+                    <h2 class="font-sans text-2xl md:text-3xl font-bold text-wine-900 mb-2">
                         ПОВЕСТЬТЕ СІЗДІ НЕ ҚЫЗЫҚТЫРДЫ?
                     </h2>
                     <p class="text-gray-700 text-sm md:text-base leading-relaxed">
@@ -504,7 +510,7 @@
                 </div>
 
                 <div class="text-center mb-8">
-                    <h2 class="font-serif text-2xl md:text-3xl font-bold text-wine-900 mb-2">
+                    <h2 class="font-sans text-2xl md:text-3xl font-bold text-wine-900 mb-2">
                         БҰЛ ПОВЕСТІ БАСҚА ОҚЫРМАНДАРҒА ҰСЫНАР МА ЕДІҢІЗ?
                     </h2>
                 </div>
@@ -556,7 +562,7 @@
                     <i class="fa-solid fa-star"></i>
                 </div>
 
-                <h2 class="font-serif text-2xl md:text-3xl font-bold text-wine-900 mb-2">
+                <h2 class="font-sans text-2xl md:text-3xl font-bold text-wine-900 mb-2">
                     Қатысқаныңызға рақмет!
                 </h2>
                 <p class="text-wine-800 font-semibold mb-6">
@@ -564,12 +570,12 @@
                 </p>
 
                 <div class="p-6 bg-cream-300/50 rounded-2xl border border-gold-400/30 my-6">
-                    <p class="font-cormorant italic text-xl md:text-2xl text-wine-900 leading-relaxed">
+                    <p class="font-sans italic text-xl md:text-2xl text-wine-900 leading-relaxed">
                         «Кітаптың соңғы беті жабылғанымен, ол оятқан ойлар мен сезімдер бізбен бірге қалады». 
                     </p>
                 </div>
 
-                <p class="font-serif font-bold text-wine-800 text-base md:text-xl tracking-wide uppercase my-6 leading-snug">
+                <p class="font-sans font-bold text-wine-800 text-base md:text-xl tracking-wide uppercase my-6 leading-snug">
                     БІРГЕ ОҚИМЫЗ! БІРГЕ ОЙ ТОЛҒАЙМЫЗ! <br>БІРГЕ ЖАҢА МАҒЫНАЛАР АШАМЫЗ!
                 </p>
 
@@ -590,7 +596,7 @@
         <section id="view-results" class="hidden w-full py-4">
             <div class="space-y-6">
                 <div class="glass-card rounded-3xl p-6 md:p-8 text-center border-b-4 border-gold-400">
-                    <h2 class="font-serif text-3xl md:text-4xl font-bold text-wine-900">
+                    <h2 class="font-sans text-3xl md:text-4xl font-bold text-wine-900">
                         КІТАП ВЕРНИСАЖЫ: ОҚЫРМАН ҮНІ
                     </h2>
                     <p class="text-gray-600 text-sm mt-1">Оқырман ой-толғауының интерактивті тақтасы</p>
@@ -599,8 +605,8 @@
                     <div class="flex flex-wrap justify-center items-center gap-4 mt-4">
                         <div class="inline-flex items-center space-x-3 bg-wine-800 text-gold-300 px-6 py-2.5 rounded-full shadow-lg border border-gold-400/50">
                             <i class="fa-solid fa-users text-lg"></i>
-                            <span class="font-serif text-lg font-bold tracking-wider">ҚАТЫСУШЫЛАР САНЫ:</span>
-                            <span id="results-total-count" class="font-mono text-2xl font-bold text-white">0</span>
+                            <span class="font-sans text-lg font-bold tracking-wider">ҚАТЫСУШЫЛАР САНЫ:</span>
+                            <span id="results-total-count" class="font-sans text-2xl font-bold text-white">0</span>
                         </div>
 
                         <!-- Cloud Sync Indicator Button -->
@@ -615,7 +621,7 @@
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
                     <!-- Block 1: Emotions Pie Chart -->
                     <div class="glass-card rounded-3xl p-6 shadow-md">
-                        <h3 class="font-serif font-bold text-wine-900 text-lg mb-2 flex items-center gap-2 border-b border-gold-400/30 pb-2">
+                        <h3 class="font-sans font-bold text-wine-900 text-lg mb-2 flex items-center gap-2 border-b border-gold-400/30 pb-2">
                             <i class="fa-solid fa-heart text-wine-700"></i>
                             1-бөлім. Оқырман сезімдері
                         </h3>
@@ -626,7 +632,7 @@
 
                     <!-- Block 3: Recommendations Pie Chart -->
                     <div class="glass-card rounded-3xl p-6 shadow-md">
-                        <h3 class="font-serif font-bold text-wine-900 text-lg mb-2 flex items-center gap-2 border-b border-gold-400/30 pb-2">
+                        <h3 class="font-sans font-bold text-wine-900 text-lg mb-2 flex items-center gap-2 border-b border-gold-400/30 pb-2">
                             <i class="fa-solid fa-thumbs-up text-wine-700"></i>
                             3-бөлім. Оқырман ұсынымдары
                         </h3>
@@ -638,7 +644,7 @@
 
                 <!-- Block 2: Reflections Horizontal Bar Chart -->
                 <div class="glass-card rounded-3xl p-6 shadow-md">
-                    <h3 class="font-serif font-bold text-wine-900 text-lg mb-2 flex items-center gap-2 border-b border-gold-400/30 pb-2">
+                    <h3 class="font-sans font-bold text-wine-900 text-lg mb-2 flex items-center gap-2 border-b border-gold-400/30 pb-2">
                         <i class="fa-solid fa-lightbulb text-wine-700"></i>
                         2-бөлім. Ой қозғайтын тақырыптар (%)
                     </h3>
@@ -650,7 +656,7 @@
                 <!-- Block 4: Participants Journal Table -->
                 <div class="glass-card rounded-3xl p-6 shadow-md">
                     <div class="flex flex-wrap items-center justify-between gap-3 mb-4 pb-2 border-b border-gold-400/30">
-                        <h3 class="font-serif font-bold text-wine-900 text-lg flex items-center gap-2">
+                        <h3 class="font-sans font-bold text-wine-900 text-lg flex items-center gap-2">
                             <i class="fa-solid fa-table-list text-wine-700"></i>
                             4-бөлім. Қатысушылар жауаптарының жалпы базасы
                         </h3>
@@ -695,7 +701,7 @@
                 <div class="w-12 h-12 bg-wine-800 text-gold-400 rounded-full flex items-center justify-center mx-auto text-xl">
                     <i class="fa-solid fa-lock"></i>
                 </div>
-                <h3 class="font-serif text-2xl font-bold text-wine-900">Ұйымдастырушы режимі</h3>
+                <h3 class="font-sans text-2xl font-bold text-wine-900">Ұйымдастырушы режимі</h3>
                 <p class="text-sm text-gray-600">Әкімші құпиясөзін енгізіңіз (бастапқы құпиясөз: admin123)</p>
 
                 <div class="max-w-xs mx-auto">
@@ -712,7 +718,7 @@
             <!-- Admin Control Section -->
             <div id="admin-control-section" class="hidden space-y-6">
                 <div class="flex items-center justify-between border-b border-gold-400/30 pb-3">
-                    <h3 class="font-serif text-xl font-bold text-wine-900">Ұйымдастырушы тақтасы</h3>
+                    <h3 class="font-sans text-xl font-bold text-wine-900">Ұйымдастырушы тақтасы</h3>
                     <span class="bg-emerald-100 text-emerald-800 text-xs px-2.5 py-1 rounded-full font-bold">Сеанс белсенді</span>
                 </div>
 
@@ -724,7 +730,7 @@
                     </label>
                     <div class="flex gap-2">
                         <input type="url" id="google-sheets-url-input" placeholder="https://script.google.com/macros/s/.../exec" 
-                            class="w-full px-3 py-2 rounded-xl border border-gray-300 bg-white text-gray-800 focus:outline-none focus:ring-1 focus:ring-wine-800 font-mono text-[11px]">
+                            class="w-full px-3 py-2 rounded-xl border border-gray-300 bg-white text-gray-800 focus:outline-none focus:ring-1 focus:ring-wine-800 font-sans text-[11px]">
                         <button onclick="saveGoogleSheetsUrl()" class="wine-gradient-btn text-white px-4 py-2 rounded-xl font-bold transition whitespace-nowrap">
                             Сақтау
                         </button>
@@ -736,17 +742,17 @@
                 <div class="grid grid-cols-2 gap-4 text-center">
                     <div class="p-4 bg-white/80 rounded-xl border border-gold-400/30 shadow-sm">
                         <span class="text-xs text-gray-500 uppercase block font-semibold">Барлық қатысушылар</span>
-                        <span id="admin-total-participants" class="font-mono text-3xl font-bold text-wine-800">0</span>
+                        <span id="admin-total-participants" class="font-sans text-3xl font-bold text-wine-800">0</span>
                     </div>
                     <div class="p-4 bg-white/80 rounded-xl border border-gold-400/30 shadow-sm">
                         <span class="text-xs text-gray-500 uppercase block font-semibold">Қабылданған жауаптар</span>
-                        <span id="admin-total-votes" class="font-mono text-3xl font-bold text-wine-800">0</span>
+                        <span id="admin-total-votes" class="font-sans text-3xl font-bold text-wine-800">0</span>
                     </div>
                 </div>
 
                 <!-- Detailed Participants Log for Analysis -->
                 <div class="bg-white/90 rounded-2xl p-4 border border-gold-400/30 max-h-60 overflow-y-auto shadow-inner">
-                    <h4 class="font-serif font-bold text-wine-900 text-sm mb-3 flex items-center gap-2">
+                    <h4 class="font-sans font-bold text-wine-900 text-sm mb-3 flex items-center gap-2">
                         <i class="fa-solid fa-list-check text-wine-700"></i>
                         Талдауға арналған жауаптардың толық журналы
                     </h4>
@@ -803,6 +809,10 @@
         let currentUser = { surname: '', firstname: '' };
         let currentVote = { emotion: '', topics: [], recommendation: '' };
         let charts = {};
+
+        if (typeof Chart !== 'undefined') {
+            Chart.defaults.font.family = 'Montserrat, sans-serif';
+        }
 
         // Translate historical Russian answers for display, charts and CSV without changing stored source data.
         const legacyValues = {
